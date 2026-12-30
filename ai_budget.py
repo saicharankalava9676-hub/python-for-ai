@@ -5,3 +5,4 @@ service_active = True
 blocked = False
 
 print(daily_limit)
+print(blocked)
